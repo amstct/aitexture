@@ -1,0 +1,250 @@
+{
+  "Hero": {
+    "badge": {
+      "label": "NEW",
+      "text": "AI 纹理生成平台",
+      "href": "#features"
+    },
+    "title": "用 AI 生成无缝纹理贴图",
+    "description": "为游戏、3D 艺术和设计项目创建令人惊叹的可平铺纹理。我们的 AI 纹理生成器可在几秒钟内生成 PBR 就绪材质。",
+    "getStarted": "开始生成",
+    "getStartedLink": "/dashboard/generate",
+    "viewDocs": "查看演示",
+    "viewDocsLink": "#features"
+  },
+  "HeroGenerator": {
+    "readyToGenerate": "准备生成纹理",
+    "promptPlaceholder": "描述您想要的纹理...（例如：'深色木纹的老橡木'）",
+    "generateButton": "生成纹理",
+    "generating": "生成中...",
+    "generationComplete": "生成完成！",
+    "copyPrompt": "复制提示词",
+    "copied": "已复制！"
+  },
+  "TextureExamples": {
+    "title": "AI 纹理示例",
+    "subtitle": "查看我们的 AI 纹理生成器通过示例提示词可以创作的内容",
+    "tryPrompt": "试试这个",
+    "copyPrompt": "复制",
+    "copied": "已复制！",
+    "viewMore": "自己试试"
+  },
+  "Features": {
+    "badge": {
+      "label": "核心功能",
+      "text": "强大的纹理生成工具"
+    },
+    "title": "创建专业纹理所需的一切",
+    "description": "从无缝平铺到 PBR 就绪材质，我们的 AI 纹理生成器处理技术工作，让您专注于创意。",
+    "items": [
+      {
+        "title": "无缝纹理生成",
+        "description": "生成完美平铺的纹理，无缝重复，没有可见的边缘或瑕疵。",
+        "details": [
+          {
+            "title": "自动接缝检测",
+            "description": "AI 在生成过程中自动检测并修复接缝问题。"
+          },
+          {
+            "title": "实时平铺预览",
+            "description": "通过我们的 WebGL 预览实时查看纹理平铺效果。"
+          },
+          {
+            "title": "无限变体",
+            "description": "为任何纹理风格生成无限变体。"
+          }
+        ],
+        "images": [
+          "/images/features/seamless-preview.png"
+        ]
+      },
+      {
+        "title": "PBR 材质输出",
+        "description": "生成完整的 PBR 纹理包，可直接用于现代 3D 引擎和渲染工具。",
+        "details": [
+          {
+            "title": "Albedo 贴图",
+            "description": "具有准确色彩表示的基础颜色纹理。"
+          },
+          {
+            "title": "Normal 贴图",
+            "description": "表面细节贴图，实现真实的凹凸深度效果。"
+          },
+          {
+            "title": "Roughness 贴图",
+            "description": "控制表面反射率和材质外观。"
+          }
+        ],
+        "images": [
+          "/images/features/pbr-maps.png"
+        ]
+      },
+      {
+        "title": "风格库",
+        "description": "从多个类别的 50+ 预配置风格中选择，立即获得结果。",
+        "details": [
+          {
+            "title": "自然纹理",
+            "description": "木材、石材、大理石、混凝土等有机材质。"
+          },
+          {
+            "title": "人造表面",
+            "description": "砖块、瓷砖、金属、织物和工业纹理。"
+          },
+          {
+            "title": "抽象与科幻",
+            "description": "未来主义图案、渐变和艺术纹理。"
+          }
+        ],
+        "images": [
+          "/images/features/style-library.png"
+        ]
+      },
+      {
+        "title": "多分辨率导出",
+        "description": "以多种分辨率导出纹理，满足任何项目需求。",
+        "details": [
+          {
+            "title": "1K 到 8K 支持",
+            "description": "生成从 1024px 到 8192px 分辨率的纹理。"
+          },
+          {
+            "title": "批量导出",
+            "description": "一键导出所有 PBR 贴图。"
+          },
+          {
+            "title": "多种格式",
+            "description": "支持 PNG、PSD 和 JPG 格式。"
+          }
+        ],
+        "images": [
+          "/images/features/resolutions.png"
+        ]
+      },
+      {
+        "title": "AI 驱动创作",
+        "description": "专为高质量纹理生成训练的高级 AI 模型。",
+        "details": [
+          {
+            "title": "文本生成纹理",
+            "description": "描述您想要的内容，让 AI 为您创建。"
+          },
+          {
+            "title": "风格一致性",
+            "description": "在多个纹理间保持一致的风格。"
+          },
+          {
+            "title": "智能增强",
+            "description": "AI 自动增强细节和质量。"
+          }
+        ],
+        "images": [
+          "/images/features/ai-generation.png"
+        ]
+      }
+    ]
+  },
+  "UseCases": {
+    "badge": {
+      "label": "使用场景",
+      "text": "谁在使用我们的平台"
+    },
+    "title": "为创意专业人士打造",
+    "description": "从独立游戏开发者到专业建筑师，我们的 AI 纹理生成器服务于广泛的创意行业。",
+    "cases": [
+      {
+        "title": "游戏开发者",
+        "description": "为 2D 和 3D 游戏创建环境纹理。生成地形、建筑和道具的无缝平铺纹理。非常适合需要高质量素材的独立开发者和游戏工作室。",
+        "image": "/placeholder.webp",
+        "icon": "Gamepad2"
+      },
+      {
+        "title": "3D 艺术家与动画师",
+        "description": "为 Blender、Maya、Cinema 4D 和其他 3D 软件生成 PBR 就绪材质。在整个项目和场景中创建一致的风格库。",
+        "image": "/placeholder.webp",
+        "icon": "Box"
+      },
+      {
+        "title": "建筑师与室内设计师",
+        "description": "为建筑渲染和室内设计可视化材质。生成逼真的木材、石材、瓷砖和织物纹理用于客户演示。",
+        "image": "/placeholder.webp",
+        "icon": "Building2"
+      },
+      {
+        "title": "网页与 UI 设计师",
+        "description": "为网站、应用和数字产品创建独特的背景图案和纹理。生成现代 UI 设计所需的微妙渐变和抽象图案。",
+        "image": "/placeholder.webp",
+        "icon": "Monitor"
+      }
+    ]
+  },
+  "Testimonials": {
+    "badge": {
+      "label": "用户评价"
+    },
+    "title": "受到全球创作者的喜爱",
+    "description": "听听用户对我们 AI 纹理生成器的评价"
+  },
+  "FAQ": {
+    "title": "常见问题",
+    "description": "关于我们的 AI 纹理生成器以及它如何帮助您创建出色材质的常见问题",
+    "items": [
+      {
+        "question": "什么是无缝纹理？",
+        "answer": "无缝纹理是一种可以重复平铺而没有可见接缝或边缘的图像。这对于 3D 模型、游戏环境和图案设计至关重要，当您需要用重复图案覆盖大表面时非常有用。"
+      },
+      {
+        "question": "什么是 PBR 纹理？",
+        "answer": "PBR（基于物理的渲染）纹理是一组描述光线如何与表面相互作用的贴图。它们包括 Albedo（颜色）、Normal（表面细节）、Roughness（反射率），有时还包括 Displacement 和 Ambient Occlusion 贴图，用于真实渲染。"
+      },
+      {
+        "question": "支持哪些分辨率？",
+        "answer": "我们支持从 1K (1024px) 到 8K (8192px) 的分辨率。免费用户可以生成 1K 纹理，付费订阅者可以访问更高分辨率用于专业项目。"
+      },
+      {
+        "question": "我可以在商业项目中使用这些纹理吗？",
+        "answer": "可以！您生成的所有纹理都可以在个人和商业项目中使用。您拥有使用我们平台创建的纹理的全部权利。"
+      },
+      {
+        "question": "如何从文本生成纹理？",
+        "answer": "只需用自然语言描述您想要的纹理（例如'深色纹理的老橡木'），选择风格类别，选择分辨率，然后点击生成。我们的 AI 将在几秒钟内为您创建纹理。"
+      },
+      {
+        "question": "有哪些文件格式可用？",
+        "answer": "我们导出为 PNG（支持透明度）、JPG（较小文件大小）和 PSD（用于进一步编辑的分层文件）。PBR 纹理包以便捷的 ZIP 文件下载。"
+      },
+      {
+        "question": "我可以免费生成多少纹理？",
+        "answer": "免费用户每天可以生成最多 10 个纹理。这每天重置，因此您可以继续创作而无需等待。对于无限生成和更高分辨率，请查看我们的订阅计划。"
+      },
+      {
+        "question": "生成后可以编辑纹理吗？",
+        "answer": "可以！您可以下载生成的纹理并在任何图像编辑软件中进行编辑。您还可以使用我们的'重混'功能基于现有纹理生成变体。"
+      }
+    ]
+  },
+  "CTA": {
+    "title": "立即开始创作令人惊叹的纹理",
+    "description": "加入数千名已经在使用我们 AI 纹理生成器的创作者。现在注册，每天获得 10 次免费生成。",
+    "button": "开始免费试用",
+    "trustText": "受到全球创作者信赖",
+    "features": {
+      "deploy": "🎨 每日 10 次免费",
+      "production": "🔧 PBR 就绪",
+      "updates": "💎 1K-8K 导出",
+      "i18n": "🌍 商业授权"
+    }
+  },
+  "Pricing": {
+    "badge": {
+      "label": "定价",
+      "text": "选择适合您的计划"
+    },
+    "title": "适合每位创作者的简单定价",
+    "description": "免费开始，需要时升级。无隐藏费用，随时取消。",
+    "annual": "年付",
+    "monthly": "月付",
+    "onetime": "一次性",
+    "saveTip": "节省 20%"
+  }
+}

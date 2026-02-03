@@ -1,0 +1,250 @@
+{
+  "Hero": {
+    "badge": {
+      "label": "NEW",
+      "text": "AI-Powered Texture Generation",
+      "href": "#features"
+    },
+    "title": "Generate Seamless Textures with AI",
+    "description": "Create stunning, tileable textures for games, 3D art, and design projects. Our AI texture generator produces PBR-ready materials in seconds.",
+    "getStarted": "Start Generating",
+    "getStartedLink": "/dashboard/generate",
+    "viewDocs": "View Demo",
+    "viewDocsLink": "#features"
+  },
+  "HeroGenerator": {
+    "readyToGenerate": "Ready to Generate",
+    "promptPlaceholder": "Describe your texture... (e.g., 'weathered oak wood with dark grain')",
+    "generateButton": "Generate Texture",
+    "generating": "Generating...",
+    "generationComplete": "Generation Complete!",
+    "copyPrompt": "Copy prompt",
+    "copied": "Copied!"
+  },
+  "TextureExamples": {
+    "title": "AI Texture Examples",
+    "subtitle": "See what our AI texture generator can create with example prompts",
+    "tryPrompt": "Try This",
+    "copyPrompt": "Copy",
+    "copied": "Copied!",
+    "viewMore": "Try It Yourself"
+  },
+  "Features": {
+    "badge": {
+      "label": "FEATURES",
+      "text": "Powerful Texture Generation Tools"
+    },
+    "title": "Everything You Need for Professional Textures",
+    "description": "From seamless tiling to PBR-ready materials, our AI texture generator handles the technical work so you can focus on creativity.",
+    "items": [
+      {
+        "title": "Seamless Texture Generation",
+        "description": "Generate perfectly tileable textures that repeat seamlessly without visible edges or artifacts.",
+        "details": [
+          {
+            "title": "Automatic Seam Detection",
+            "description": "AI automatically detects and fixes seam issues during generation."
+          },
+          {
+            "title": "Real-Time Tiling Preview",
+            "description": "See how textures tile in real-time with our WebGL preview."
+          },
+          {
+            "title": "Infinite Variations",
+            "description": "Generate unlimited variations of any texture style."
+          }
+        ],
+        "images": [
+          "/images/features/seamless-preview.png"
+        ]
+      },
+      {
+        "title": "PBR Material Output",
+        "description": "Generate complete PBR texture packs ready for modern 3D engines and rendering tools.",
+        "details": [
+          {
+            "title": "Albedo Maps",
+            "description": "Base color textures with accurate color representation."
+          },
+          {
+            "title": "Normal Maps",
+            "description": "Surface detail maps for realistic bump and depth effects."
+          },
+          {
+            "title": "Roughness Maps",
+            "description": "Control surface reflectivity and material appearance."
+          }
+        ],
+        "images": [
+          "/images/features/pbr-maps.png"
+        ]
+      },
+      {
+        "title": "Style Library",
+        "description": "Choose from 50+ pre-configured styles across multiple categories for instant results.",
+        "details": [
+          {
+            "title": "Natural Textures",
+            "description": "Wood, stone, marble, concrete, and more organic materials."
+          },
+          {
+            "title": "Man-Made Surfaces",
+            "description": "Brick, tile, metal, fabric, and industrial textures."
+          },
+          {
+            "title": "Abstract & Sci-Fi",
+            "description": "Futuristic patterns, gradients, and artistic textures."
+          }
+        ],
+        "images": [
+          "/images/features/style-library.png"
+        ]
+      },
+      {
+        "title": "Multi-Resolution Export",
+        "description": "Export your textures in multiple resolutions to match any project requirements.",
+        "details": [
+          {
+            "title": "1K to 8K Support",
+            "description": "Generate textures from 1024px to 8192px resolution."
+          },
+          {
+            "title": "Batch Export",
+            "description": "Export all PBR maps at once with a single click."
+          },
+          {
+            "title": "Multiple Formats",
+            "description": "Support for PNG, PSD, and JPG formats."
+          }
+        ],
+        "images": [
+          "/images/features/resolutions.png"
+        ]
+      },
+      {
+        "title": "AI-Powered Creation",
+        "description": "Advanced AI models trained specifically for high-quality texture generation.",
+        "details": [
+          {
+            "title": "Text-to-Texture",
+            "description": "Describe what you want and let AI create it."
+          },
+          {
+            "title": "Style Consistency",
+            "description": "Maintain consistent style across multiple textures."
+          },
+          {
+            "title": "Smart Enhancement",
+            "description": "AI automatically enhances detail and quality."
+          }
+        ],
+        "images": [
+          "/images/features/ai-generation.png"
+        ]
+      }
+    ]
+  },
+  "UseCases": {
+    "badge": {
+      "label": "USE CASES",
+      "text": "Who Uses Our Platform"
+    },
+    "title": "Built for Creative Professionals",
+    "description": "From indie game developers to professional architects, our AI texture generator serves a wide range of creative industries.",
+    "cases": [
+      {
+        "title": "Game Developers",
+        "description": "Create environment textures for 2D and 3D games. Generate seamless tileable textures for terrain, buildings, and props. Perfect for indie developers and game studios who need high-quality assets quickly.",
+        "image": "/placeholder.webp",
+        "icon": "Gamepad2"
+      },
+      {
+        "title": "3D Artists & Animators",
+        "description": "Generate PBR-ready materials for Blender, Maya, Cinema 4D, and other 3D software. Create consistent style libraries across entire projects and scenes.",
+        "image": "/placeholder.webp",
+        "icon": "Box"
+      },
+      {
+        "title": "Architects & Interior Designers",
+        "description": "Visualize materials for architectural renderings and interior designs. Generate realistic wood, stone, tile, and fabric textures for client presentations.",
+        "image": "/placeholder.webp",
+        "icon": "Building2"
+      },
+      {
+        "title": "Web & UI Designers",
+        "description": "Create unique background patterns and textures for websites, apps, and digital products. Generate subtle gradients and abstract patterns for modern UI designs.",
+        "image": "/placeholder.webp",
+        "icon": "Monitor"
+      }
+    ]
+  },
+  "Testimonials": {
+    "badge": {
+      "label": "TESTIMONIALS"
+    },
+    "title": "Loved by Creators Worldwide",
+    "description": "See what our users are saying about our AI texture generator"
+  },
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about our AI texture generator and how it can help you create stunning materials",
+    "items": [
+      {
+        "question": "What is a seamless texture?",
+        "answer": "A seamless texture is an image that can be tiled repeatedly without visible seams or edges. This is essential for 3D models, game environments, and pattern designs where you need to cover large surfaces with a repeating pattern."
+      },
+      {
+        "question": "What are PBR textures?",
+        "answer": "PBR (Physically Based Rendering) textures are a set of maps that describe how light interacts with a surface. They include Albedo (color), Normal (surface detail), Roughness (reflectivity), and sometimes Displacement and Ambient Occlusion maps for realistic rendering."
+      },
+      {
+        "question": "What resolutions are supported?",
+        "answer": "We support resolutions from 1K (1024px) up to 8K (8192px). Free users can generate 1K textures, while paid subscribers can access higher resolutions for professional projects."
+      },
+      {
+        "question": "Can I use these textures in commercial projects?",
+        "answer": "Yes! All textures you generate are yours to use in personal and commercial projects. You retain full rights to the textures you create with our platform."
+      },
+      {
+        "question": "How do I generate textures from text?",
+        "answer": "Simply describe the texture you want in natural language (e.g., 'weathered oak wood with dark grain'), select a style category, choose your resolution, and click generate. Our AI will create the texture for you in seconds."
+      },
+      {
+        "question": "What file formats are available?",
+        "answer": "We export to PNG (with transparency support), JPG (for smaller file sizes), and PSD (layered files for further editing). PBR texture packs are downloaded as a convenient ZIP file."
+      },
+      {
+        "question": "How many free textures can I generate?",
+        "answer": "Free users can generate up to 10 textures per day. This resets daily, so you can continue creating without waiting. For unlimited generation and higher resolutions, check out our subscription plans."
+      },
+      {
+        "question": "Can I edit textures after generation?",
+        "answer": "Yes! You can download generated textures and edit them in any image editing software. You can also use our 'remix' feature to generate variations based on an existing texture."
+      }
+    ]
+  },
+  "CTA": {
+    "title": "Start Creating Stunning Textures Today",
+    "description": "Join thousands of creators who are already using our AI texture generator. Sign up now and get 10 free generations every day.",
+    "button": "Start Free Trial",
+    "trustText": "Trusted by creators worldwide",
+    "features": {
+      "deploy": "🎨 10 Free Daily",
+      "production": "🔧 PBR Ready",
+      "updates": "💎 1K-8K Export",
+      "i18n": "🌍 Commercial License"
+    }
+  },
+  "Pricing": {
+    "badge": {
+      "label": "PRICING",
+      "text": "Choose the plan that fits your needs"
+    },
+    "title": "Simple Pricing for Every Creator",
+    "description": "Start free and upgrade when you need more. No hidden fees, cancel anytime.",
+    "annual": "Annual",
+    "monthly": "Monthly",
+    "onetime": "One-Time",
+    "saveTip": "Save 20%"
+  }
+}
